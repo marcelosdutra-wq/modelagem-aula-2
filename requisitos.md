@@ -36,4 +36,4 @@
 - O sistema deve manter o histórico dos pacientes por tempo mínimo de 5 anos.
 - O sistema deve manter as credenciais do paciente para acesso rápido.
 - O sistema deve permitir autenticação do acesso por biometria/reconhecimento facial.
-- O sistema deve manter arquitetura semelhante ao "ClinicSys 1.0", quando possível.
+- O sistema deve manter arquitetura semelhante ao "ClinicSys 1.0", quando possível."# modelagem-aula-2" 
